@@ -1,0 +1,136 @@
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1_MarkupCompile.cache
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.g.resources
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfoInputs.cache
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfo.cs
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.CoreCompileInputs.cache
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.exe
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.deps.json
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.runtimeconfig.json
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.pdb
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.AssemblyReference.cache
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStati.53D5BF9B.Up2Date
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\refint\GasStationWPF1.dll
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.pdb
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.genruntimeconfig.cache
+C:\Users\ClassUser\source\repos\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\ref\GasStationWPF1.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.exe
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.deps.json
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.runtimeconfig.json
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.pdb
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\MySql.Data.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.AssemblyReference.cache
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.baml
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\App.g.cs
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1_MarkupCompile.cache
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.g.resources
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.GeneratedMSBuildEditorConfig.editorconfig
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfoInputs.cache
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfo.cs
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.CoreCompileInputs.cache
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\refint\GasStationWPF1.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.pdb
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.genruntimeconfig.cache
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\ref\GasStationWPF1.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.exe
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.deps.json
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.runtimeconfig.json
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.pdb
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.AssemblyReference.cache
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1_MarkupCompile.cache
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.g.resources
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfoInputs.cache
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfo.cs
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.CoreCompileInputs.cache
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.CopyComplete
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\refint\GasStationWPF1.dll
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.pdb
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.genruntimeconfig.cache
+C:\Users\Hasee\OneDrive\Desktop\Курсовая\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\ref\GasStationWPF1.dll
+D:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStati.53D5BF9B.Up2Date
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.exe
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.deps.json
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.runtimeconfig.json
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\GasStationWPF1.pdb
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\MySql.Data.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\ZstdSharp.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.AssemblyReference.cache
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.baml
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\App.g.cs
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1_MarkupCompile.cache
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.g.resources
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.GeneratedMSBuildEditorConfig.editorconfig
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfoInputs.cache
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.AssemblyInfo.cs
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.csproj.CoreCompileInputs.cache
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStati.53D5BF9B.Up2Date
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\refint\GasStationWPF1.dll
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.pdb
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\GasStationWPF1.genruntimeconfig.cache
+E:\курсач наносит ответный удар\GasStationWPF1\GasStationWPF1\obj\Debug\net8.0-windows\ref\GasStationWPF1.dll
